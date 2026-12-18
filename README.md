@@ -1,5 +1,11 @@
 # Services Page Design
 
+![Stack](https://img.shields.io/badge/Stack-ZIP-0552df?style=flat-square) ![Project type](https://img.shields.io/badge/Project%20type-Design%20archive-0f3cb0?style=flat-square)
+
+[Prerequisites](#prerequisites) · [Walkthrough](#step-by-step-walkthrough) · [File flow](#how-the-files-fit-together) · [Troubleshooting](#troubleshooting)
+
+---
+
 This repository contains [our_services.zip](our_services.zip), an archive of a services-page design. The source is distributed as a ZIP rather than as individual files in the repository.
 
 Download and inspect the archive contents before integrating it into a site. This repository is not a hosted demo.
@@ -21,8 +27,14 @@ A ZIP extractor and an editor or browser for inspecting source files.
 
 ## Troubleshooting
 
+<details>
+<summary>Common preview and setup issues</summary>
+
 Do not deploy the archive directly. If a local preview loses assets, first check that the full archive was extracted with its directory structure intact.
+
+</details>
 
 ## Scope and limitations
 
-The archive was not executed in this review; no build command, dependency list, or hosted demo is asserted.
+> [!NOTE]
+> The archive was not executed in this review; no build command, dependency list, or hosted demo is asserted.
