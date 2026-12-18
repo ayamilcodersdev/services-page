@@ -23,6 +23,10 @@ A ZIP extractor and an editor or browser for inspecting source files.
 
 ## How the files fit together
 
+| Path | Role |
+| --- | --- |
+| [`our_services.zip`](our_services.zip) | Packaged design. Inspect the archive for its source tree. |
+
 `our_services.zip` is the only tracked project deliverable at the repository root. The archive itself is the source of truth for its internal file layout.
 
 ## Troubleshooting
